@@ -1,0 +1,64 @@
+.mc-benefit-card {
+  width: 100%;
+  max-width: 300px;
+  background: white;
+  border-radius: 4px;
+  padding: 1.5rem;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+  flex: 1;
+  height: auto;
+  margin: 0.5rem;
+  position: relative; /* Animatsiya uchun zarur */
+  overflow: hidden; /* Animatsiya chegaradan tashqariga chiqmasligi uchun */
+
+}
+
+.mc-benefit-card::before {
+  content: '';
+  position: absolute;
+  top: -100%; /* Animatsiya tepadan boshlanadi */
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #e0f7fa; /* Hoverdagi orqa fon rangi (masalan, och ko‘k) */
+  transition: top 0.5s ease; /* Silliq harakat */
+  z-index: -1; /* Kontentni yopmasligi uchun */
+}
+
+.mc-benefit-card:hover::before {
+  top: 0; /* Hover bo‘lganda fon pastga tushadi */
+}
+
+.mc-title {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.mc-description {
+  max-width: 250px;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  color: #212529;
+}
+
+.mc-icon {
+  font-size: 70px;
+  color: #2a2c2e;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 600px) {
+  .mc-benefit-card {
+    max-width: 100%;
+    margin: 0.5rem 0;
+  }
+}

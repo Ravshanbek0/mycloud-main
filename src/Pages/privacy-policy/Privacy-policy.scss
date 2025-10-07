@@ -1,0 +1,81 @@
+.container{
+    width: 1320px;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.center{
+  text-align: center;
+}
+
+.privacyPolic{
+    width: 100%;
+    background-color: #F5F6F8;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.privacySection-title{
+  color: black;
+}
+
+.privacy-title,
+.privacySection-title{
+    font-size: 2.3rem;
+    margin-top: 0;
+    margin-bottom: .7rem;
+    font-weight: 500;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.privacy-subtitle{
+    color: rgba(0, 0, 0, 0.76);
+    margin-top: .5rem ;
+    margin-bottom: 1rem;    
+}
+
+.privacyInfo{
+  margin: 1rem;
+}
+
+
+@media screen and (max-width: 320px){
+  .container {
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 480px){
+  .container {
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+  } 
+}
+
+@media screen and (min-width: 480px) and (max-width: 768px){
+  .container{
+    width: 90%;
+    height: 100%;
+    padding: 0 25px;       
+  }  
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px){
+  .container{
+    width: 90%;
+    height: 100%;
+    padding: 0 25px;
+  }
+ 
+}
+
+@media screen and (min-width: 992px) and (max-width: 1320px){
+  .container{
+    width: 95%;
+    height: 100%;
+  }
+}

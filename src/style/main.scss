@@ -1,0 +1,25 @@
+$text-color: #32363B;
+$btn-color: #0A7CAD;
+$list-bg: #F5F6F8;
+$text-font: Arial;
+$bg-color: #F5F6F8;
+
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  }
+
+  @mixin flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+  }
+  
+  
+
+
+  

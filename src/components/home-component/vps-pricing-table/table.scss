@@ -1,0 +1,153 @@
+.vps-table {
+  max-width: 1360px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  .vps-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+
+  .vps-subtitle {
+    color: #6b7280;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .vps-scroll {
+    overflow-x: auto;
+
+    .vps-pricing-table {
+      width: 100%;
+      min-width: 600px; // ⚠️ muhim: scroll bo'lishi uchun kerak
+      border-collapse: collapse;
+      border: 1px solid rgb(209, 209, 209);
+
+      th,
+      td {
+        padding: 14px;
+        text-align: center;
+
+        font-size: 14px;
+        white-space: nowrap; // juda uzun matnlar bir qatorda qoladi
+      }
+
+      td {
+        border-bottom: 1px solid rgb(209, 209, 209);
+      }
+
+      thead {
+        border-bottom: 2px solid black;
+      }
+
+      .vps-name {
+        font-weight: 600;
+      }
+
+      .vps-os {
+        gap: 10px;
+
+        img {
+          margin-left: 5px;
+          width: 40px;
+          height: 40px;
+        }
+      }
+
+      .vps-button {
+        background-color: #3b82f6;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 4px;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #2563eb;
+        }
+      }
+    }
+  }
+
+  .vps-contact {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: #374151;
+    display: flex;
+    justify-content: center;
+    color: #2563eb;
+    text-decoration: underline;
+  }
+
+  // 📱 RESPONSIVE STYLES
+  @media (max-width: 768px) {
+    padding: 0.5rem;
+
+    .vps-title {
+      font-size: 20px;
+    }
+
+    .vps-subtitle {
+      font-size: 14px;
+    }
+
+    .vps-scroll {
+      .vps-pricing-table {
+        th,
+        td {
+          font-size: 12px;
+          padding: 0.4rem;
+        }
+
+        .vps-button {
+          font-size: 12px;
+        }
+      }
+    }
+
+    .vps-contact {
+      font-size: 0.75rem;
+    }
+  }
+}
+
+
+.vps-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* Full viewport height to center the loader */
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3; /* Light gray border */
+  border-top: 4px solid #3498db; /* Blue spinning part */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.vps-loader p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #333;
+}
