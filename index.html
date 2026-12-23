@@ -1,15 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="uz">
   <head>
     <meta charset="UTF-8" />
-    <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <title>MyCloud</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#070b18" />
+    <meta name="description" content="MyCloud — O‘zbekistondagi data-markazda SSD hosting, VPS serverlar, colocation va bulutli videokuzatuv." />
+    <meta property="og:title" content="MyCloud — hosting, VPS va bulutli xizmatlar" />
+    <meta property="og:description" content="Toshkentdagi data-markazda tez va ishonchli hosting, VPS serverlar va colocation." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>MyCloud — hosting, VPS va bulutli xizmatlar</title>
+    <script>
+      // Mavzu sahifa chizilishidan oldin qo'llanadi (oq "miltillash" bo'lmasin)
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   </body>
 </html>
